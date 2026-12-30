@@ -1,0 +1,6 @@
+{
+  "name": "FitTrack – Smart Gym and Fitness Management System",
+  "description": "Full-stack gym and fitness management platform for administrators, trainers, and members covering memberships, workouts, QR attendance, fitness progress, diet plans, payments, and analytics.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
